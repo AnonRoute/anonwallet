@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Build outputs and local packaging artifacts
+*.deb
+*.AppImage
+*.apk
+*.aab
+*.idsig
+packaging/build/
+packaging/dist/
+release/
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/dist/
+android/local.properties
+android/keystore/
+*.jks
+*.keystore
+
+# Local / editor / OS
+.env
+*.log
+.idea/
+*.iml
+.DS_Store

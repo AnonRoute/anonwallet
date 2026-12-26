@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=AnonWallet
+Comment=Private, self-custodial Monero (XMR) wallet with swaps
+Exec=@EXEC@
+Icon=anonwallet
+Terminal=false
+Categories=Office;Finance;
+Keywords=monero;xmr;crypto;wallet;swap;anonwallet;
+StartupNotify=true

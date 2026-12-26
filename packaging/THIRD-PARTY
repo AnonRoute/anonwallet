@@ -1,0 +1,75 @@
+AnonWallet bundles or uses the following third-party software and services:
+
+1. qrcode (vendored under vendor/qrcode)
+   Copyright (c) 2011-2025, Lincoln Loop
+   License: BSD-3-Clause. See vendor/qrcode/LICENSE.
+
+2. Monero CLI (not bundled; downloaded and cryptographically verified at
+   first run, or detected on the system)
+   Copyright (c) 2014-2025, The Monero Project
+   License: BSD-3-Clause.
+   https://github.com/monero-project/monero
+
+3. GnuPG / gpgv and the binaryFate OpenPGP public key
+   Used only to verify the signed Monero checksum file.
+   License: GPL-3.0-or-later (gpgv in the AppImage).
+
+4. cryptography (bundled in the AppImage for the encrypted vault and backups)
+   Copyright (c) The Python Cryptographic Authority and individual contributors
+   License: Apache-2.0 OR BSD-3-Clause.
+
+5. Tor (bundled in the AppImage as an optional private client)
+   Copyright (c) The Tor Project
+   License: BSD-3-Clause.
+
+6. bubblewrap (bundled in the AppImage for sandboxing backend processes)
+   Copyright (c) Alexander Larsson and contributors
+   License: LGPL-2.1-or-later.
+
+7. Market data: CoinGecko public API (https://www.coingecko.com)
+   Data is provided by CoinGecko; AnonWallet is not affiliated with CoinGecko.
+
+8. Swaps: AnonRoute (https://anonroute.to and its Tor onion mirror)
+   AnonRoute is an independent, non-custodial swap router; trades are executed
+   by independent third-party providers with their own KYC, limits and logging
+   policies. AnonWallet is not affiliated with AnonRoute or any provider.
+
+9. Recommended remote-node list: cebulka.in article "List of Recommended Monero
+   Remote Nodes" (https://cebulka.in/en/posts/monero-recommended-remote-nodes/).
+   Node details are used as a convenience preset list only.
+
+10. Clearnet remote-node list source: monero.fail (https://monero.fail/).
+    Node details are used as a convenience preset list only.
+
+The AnonWallet source code is released under the MIT license (see LICENSE).
+
+Android app (android/, GPL-3.0; see android/LICENSE):
+
+11. Monero Wallet SDK (im.molly:monero-wallet-sdk 1.0.0)
+    Copyright (c) MollyIM and contributors (https://github.com/mollyim/monero-wallet-sdk)
+    License: GPL-3.0. Embeds Monero wallet2 (wallet2_api) compiled for Android.
+    The AnonWallet Android app links this SDK and is therefore GPL-3.0.
+
+12. The Monero Project (wallet2 / wallet2_api, embedded in the SDK native libs)
+    Copyright (c) 2014-2025, The Monero Project
+    License: BSD-3-Clause. https://github.com/monero-project/monero
+
+13. ZXing core (com.google.zxing:core 3.5.3) - local QR code rendering
+    Copyright (c) ZXing authors
+    License: Apache-2.0.
+
+14. OkHttp (com.squareup.okhttp3:okhttp 4.10.0)
+    Copyright (c) Square, Inc.
+    License: Apache-2.0.
+
+15. AndroidX / Jetpack Compose / Material 3
+    Copyright (c) The Android Open Source Project
+    License: Apache-2.0.
+
+16. Kotlin, kotlinx.coroutines, Android Gradle Plugin
+    Copyright (c) JetBrains s.r.o. and contributors
+    License: Apache-2.0.
+
+17. Swaps (Android): AnonRoute (https://anonroute.to and its onion mirror)
+    Independent non-custodial swap router; providers have their own KYC,
+    limits and logging policies. AnonWallet is not affiliated with AnonRoute.
